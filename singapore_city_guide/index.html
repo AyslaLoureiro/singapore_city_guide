@@ -4,29 +4,180 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Singapore City Guide</title>
-       <link rel="stylesheet" href="style.css" />
+       <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
+<div class="banner">
+     <video class="banner-video" autoplay muted loop playsinline>
+        <source src="mainvideo.mp4" type="video/mp4">
+        Your browser does not support video.
+    </video>
+    <!-- <img src="images/singaporeimg.jpg" alt="Singapore" width="600"/> -->
     <header>
-     
         <h1>Singapore City Guide</h1>
-         <button class="btn_burguer">
-            <span></span>
-             <span></span>
-              <span></span>
+
+         <button class="btn_burguer" id="btn_burguer">
+            <span class="burguer-line"></span>
+             <span class="burguer-line"></span>
+              <span class="burguer-line"></span>
             </button>
-        
-    </header>
-        <img src="singaporeimg.jpg" alt="Singapore" width="600"/>
-         <h2>Your Ultimate Destination Guide</h2>
-    <section>
-        <ul>
-            <li>Attraction 1</li>
-            <li>Attraction 2</li>
-            <li>Attraction 3</li>
-        </ul>
+
+        <nav class="menu" id="menu">
+            <a class="menunav-link" href="pages/history.html">Singapore History</a>
+            <a class="menunav-link"  href="pages/food.html">Singapore Typical Foods</a>
+            <a class="menunav-link" href="pages/airport.html">Singapore Airport</a>
+              <a class="menunav-link" href="pages/contact.html">Contact</a>
+
+        </nav>
+
+    </header>  
+</div>    
+   <section class="category-buttons">
+
+    <a href="#landmarks" class="category-btn">Landmark</a>
+    <a href="#museums" class="category-btn">Museum</a>
+    <a href="#parks" class="category-btn">Park</a>
+    <a href="#culture" class="category-btn">Culture</a>
+    <a href="#food" class="category-btn">Food</a>
+    <a href="#shopping" class="category-btn">Shopping</a>
+    <a href="#favorites" class="category-btn favorite-btn">♥ Favorites</a>
+
     </section>
-            <script type="module" src="/src/main.jsx"></script>
+
+<main class="categories-container">
+
+    <section id="landmarks" class="category-section">
+        <h2>Landmarks</h2>
+        <div class="cards-grid" id="landmarks-cards"></div>
+    </section>
+
+    <section id="museums" class="category-section">
+        <h2>Museums</h2>
+        <div class="cards-grid" id="museums-cards"></div>
+    </section>
+
+    <section id="parks" class="category-section">
+        <h2>Parks</h2>
+        <div class="cards-grid" id="parks-cards"></div>
+    </section>
+
+    <section id="culture" class="category-section">
+        <h2>Culture</h2>
+        <div class="cards-grid" id="culture-cards"></div>
+    </section>
+
+    <section id="food" class="category-section">
+        <h2>Food</h2>
+        <div class="cards-grid" id="food-cards"></div>
+    </section>
+
+    <section id="shopping" class="category-section">
+        <h2>Shopping</h2>
+        <div class="cards-grid" id="shopping-cards"></div>
+    </section>
+
+    <section id="favorites" class="category-section">
+        <h2>♥ My Favorites</h2>
+        <div class="cards-grid" id="favorites-cards"></div>
+    </section>
+
+</main>
+
+    <div class= "container">
+        <h2 class="container-title">Your Ultimate Destination Guide</h2>
+        <p>Discover Singapore
+            where futuristic architecture meets rich culture and breathtaking nature. Explore a city full of colors, flavors and unforgettable experiences. Your next adventure starts here!</p>
+    </div>
+
+<section class="carousel">
+
+    <div class="carousel-container">
+
+        <div class="carousel-slide active">
+            <img src="images/marinabay.jpg" alt="Marina Bay Sands">
+            <a href="pages/marina-bay.html" class="carousel-button"> Marina Bay Sands</a>
+            <p class="carousel-text">Marina Bay Sands is one of Singapore’s most iconic landmarks, famous for its stunning architecture, luxury hotel, and breathtaking skyline views.</p>
+        </div>
+
+        <div class="carousel-slide">
+            <img src="images/gardens.jpg" alt="Gardens by the Bay">
+            <a href="pages/gardens.html" class="carousel-button">Gardens by the Bay</a>
+             <p class="carousel-text">Gardens by the Bay is a futuristic botanical garden in Singapore, known for its impressive Supertree Grove and conservatories.</p>
+
+        </div>
+
+        <div class="carousel-slide">
+            <img src="images/merlion.jpg" alt="Merlion Park">
+            <a href="pages/merlion.html" class="carousel-button">Merlion Park</a>
+             <p class="carousel-text">The Merlion is a famous landmark in Singapore, combining the head of a lion with the body of a fish.</p>
+
+        </div>
+
+        <div class="carousel-slide">
+            <img src="images/flyer.jpg" alt="Singapore Flyer">
+            <a href="pages/flyer.html" class="carousel-button">Singapore Flyer</a>
+            <p class="carousel-text">The Singapore Flyer is a giant observation wheel on the island of Singapore, offering panoramic views of the city.</p>
+
+        </div>
+
+        <div class="carousel-slide">
+            <img src="images/universal.jpg" alt="Universal Studios">
+            <a href="pages/universal.html" class="carousel-button">Universal Studios</a>
+            <p class="carousel-text">Universal Studios Singapore is a theme park located in the heart of Singapore, offering thrilling rides and attractions.</p>
+        </div>
+
+        <div class="carousel-slide">
+            <img src="images/clarke.jpg" alt="Clarke Quay">
+            <a href="pages/clarke-quay.html" class="carousel-button">Clarke Quay</a>
+            <p class="carousel-text">Clarke Quay is a vibrant waterfront area in Singapore, known for its colonial architecture and lively atmosphere.</p>
+        </div>
+
+    </div>
+
+    <button class="prev" id="prev">&#10094;</button>
+    <button class="next" id="next">&#10095;</button>
+
+</section>
+   
+
+
+<footer class="footer">
+    <div class="footer-content">
+
+        <div class="footer-about">
+            <h2>Singapore City Guide</h2>
+            <p>
+                Discover Singapore's most iconic places,
+                unforgettable experiences and hidden gems.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Explore</h3>
+            <a href="index.html">Home</a>
+            <a href="pages/marina-bay.html">Marina Bay Sands</a>
+            <a href="pages/gardens.html">Gardens by the Bay</a>
+            <a href="pages/merlion.html">Merlion Park</a>
+        </div>
+
+        <div class="footer-links">
+            <h3>Discover More</h3>
+            <a href="pages/flyer.html">Singapore Flyer</a>
+            <a href="pages/universal.html">Universal Studios</a>
+            <a href="pages/clarke-quay.html">Clarke Quay</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Singapore City Guide. All rights reserved.</p>
+        <p>Made with ♥ for travellers.</p>
+    </div>
+</footer>
+
+<script src="cards.js"></script>
+<script type="module" src="/src/main.jsx"></script>
+<script src="script.js"></script>
 
 </body>
 </html>
