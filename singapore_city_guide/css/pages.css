@@ -137,6 +137,86 @@ body {
     border-radius: 8px;
 }
 
+
+/* Contact Section */
+
+.contact-section {
+    width: 85%;
+    max-width: 700px;
+    margin: 60px auto;
+    padding: 30px;
+    background-color: #f5f3ef;
+    border-radius: 12px;
+}
+
+.contact-section h2 {
+    color: #80652f;
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.contact-section p {
+    color: #555;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.form-group label {
+    color: #80652f;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #97b0b0;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #80652f;
+}
+
+.contact-button {
+    background-color: #80652f;
+    color: white;
+    border: none;
+    padding: 13px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.contact-button:hover {
+    background-color: #97b0b0;
+}
+
+
 /* Mobile */
 @media (max-width: 600px) {
     .place-page .photo-gallery {
