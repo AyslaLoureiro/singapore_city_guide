@@ -65,6 +65,16 @@ singapore_city_guide/
 
 The website will open in your default browser.
 
+
+## Live Website
+
+You can visit the live version of the Singapore City Guide using the link below:
+
+**[Open Singapore City Guide](https://singaporecityguide.vercel.app/)**
+
+Explore the website, discover Singapore's attractions, browse the different categories and save your favourite places!
+
+
 ## Contact Form
 
 The website includes a contact form where visitors can enter their name, telephone number, email address and a message.
