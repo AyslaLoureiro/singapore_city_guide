@@ -120,6 +120,7 @@ gap: 7px;
     display: flex;
     justify-content: center;
     align-items: center;
+    flex-wrap: wrap;
     gap: 5px;
     width: 95%;
     margin: 5px auto;
@@ -446,5 +447,127 @@ text-align: center;
     .footer-bottom {
         flex-direction: column;
         text-align: center;
+    }
+
+    .banner {
+        height: 280px;
+    }
+
+    header h1 {
+        font-size: 17px;
+        max-width: 220px;
+    }
+
+    .category-buttons {
+        width: 100%;
+        padding: 0 8px;
+        gap: 6px;
+    }
+
+    .category-btn {
+        flex: 1 1 calc(50% - 6px);
+        max-width: calc(50% - 3px);
+        white-space: normal;
+    }
+
+    .categories-container {
+        width: 100%;
+        margin: 24px auto;
+    }
+
+    .category-section h2 {
+        margin-inline: 12px;
+        font-size: 22px;
+    }
+
+    .cards-grid {
+        padding: 12px;
+    }
+
+    .place-card img {
+        height: 190px;
+    }
+
+    .container {
+        padding: 16px 14px;
+    }
+
+    .carousel {
+        width: calc(100% - 24px);
+        margin: 28px auto;
+    }
+
+    .carousel-slide img {
+        height: 260px;
+    }
+
+    .carousel-button {
+        bottom: 58px;
+        left: 10px;
+        max-width: calc(100% - 20px);
+        padding: 9px 12px;
+        font-size: 13px;
+    }
+
+    .carousel-text {
+        max-width: 92%;
+        font-size: 14px;
+    }
+
+    .prev,
+    .next {
+        padding: 9px;
+    }
+
+    .footer {
+        padding: 32px 18px 16px;
+    }
+}
+
+@media (max-width: 320px) {
+    header {
+        left: 8px;
+        right: 8px;
+    }
+
+    header h1 {
+        font-size: 15px;
+        max-width: 180px;
+    }
+
+    .btn_burguer {
+        width: 32px;
+        height: 32px;
+    }
+
+    .menu {
+        width: 180px;
+        max-width: calc(100vw - 16px);
+        padding: 12px;
+    }
+
+    .menunav-link {
+        width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+        padding: 8px 6px;
+    }
+
+    .category-btn {
+        flex: 1 1 calc(50% - 5px);
+        font-size: 11px;
+        padding: 8px 3px;
+    }
+
+    .card-content {
+        padding: 12px;
+    }
+
+    .carousel-slide img {
+        height: 220px;
+    }
+
+    .carousel-button {
+        bottom: 70px;
     }
 }
