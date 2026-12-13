@@ -211,6 +211,8 @@ function displayPlaces() {
     });
 
     displayFavorites();
+    
+     updateFavoritesCount();
 }
 
 
@@ -234,6 +236,17 @@ function displayFavorites() {
         .map(place => createCard(place))
         .join("");
 }
+
+// UPDATE FAVORITES COUNTER
+function updateFavoritesCount() {
+
+    const counter = document.getElementById("favorites-count");
+
+    if (!counter) return;
+
+    counter.textContent = favorites.length;
+}
+
 
 
 // ADD OR REMOVE FAVORITES
