@@ -20,7 +20,7 @@
         Feel free to send us a message!
     </p>
 
-    <form class="contact-form" id="contact-form">
+    <form class="contact-form" id="contact-form" novalidate>
 
         <div class="form-group">
             <label for="name">Full Name</label>
@@ -28,6 +28,8 @@
                 type="text"
                 id="name"
                 name="name"
+                minlength="2"
+                maxlength="100"
                 placeholder="Enter your name"
                 required>
         </div>
@@ -38,6 +40,7 @@
                 type="tel"
                 id="phone"
                 name="phone"
+               pattern="[0-9+() -]{7,20}"
                 placeholder="Enter your phone number"
                 required>
         </div>
@@ -58,6 +61,8 @@
                 id="message"
                 name="message"
                 rows="5"
+                minlength="10"
+            maxlength="1000"
                 placeholder="Write your message here..."
                 required></textarea>
         </div>
@@ -69,6 +74,6 @@
     </form>
 </section>
 
-  
+  <script src="../script.js" defer></script>
 </body>
 </html>

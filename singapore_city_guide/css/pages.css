@@ -207,6 +207,19 @@ body {
     border-color: #80652f;
 }
 
+.form-feedback {
+    display: none; 
+    margin: 0; 
+    padding: 0; 
+    height: 0;
+}
+
+.form-feedback.show {
+    display: block;
+    height: auto;
+    margin-top: 10px;
+}
+
 .contact-button {
     background-color: #80652f;
     color: white;
@@ -221,6 +234,26 @@ body {
 
 .contact-button:hover {
     background-color: #97b0b0;
+}
+
+.input-error {
+    border: 2px solid #e53935 !important;
+}
+
+.input-success {
+    border: 2px solid #2e9d55 !important;
+}
+
+.error-message {
+    color: #e53935;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.success-message {
+    color: #2e9d55;
+    font-size: 13px;
+    margin-top: 5px;
 }
 
 
