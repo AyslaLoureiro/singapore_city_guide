@@ -211,7 +211,7 @@ function displayPlaces() {
     });
 
     displayFavorites();
-    
+
      updateFavoritesCount();
 }
 
@@ -246,6 +246,75 @@ function updateFavoritesCount() {
 
     counter.textContent = favorites.length;
 }
+
+
+// SEARCH ATTRACTIONS
+
+const searchInput = document.getElementById("search-input");
+const searchButton = document.getElementById("search-button");
+const searchResults = document.getElementById("search-results");
+
+function searchAttractions() {
+
+    const searchTerm = searchInput.value
+        .toLowerCase()
+        .trim();
+
+    // Clear previous results
+    searchResults.innerHTML = "";
+
+    // Empty search
+    if (searchTerm === "") {
+        searchResults.innerHTML = "";
+        return;
+    }
+
+    // Filter attractions
+    const filteredPlaces = places.filter(place => {
+
+        return (
+            place.name.toLowerCase().includes(searchTerm) ||
+            place.category.toLowerCase().includes(searchTerm) ||
+            place.description.toLowerCase().includes(searchTerm)
+        );
+
+    });
+
+    // No results
+    if (filteredPlaces.length === 0) {
+
+        searchResults.innerHTML = `
+            <p class="search-message">
+                No attractions found. Try another search!
+            </p>
+        `;
+
+        return;
+    }
+
+    // Display results
+    searchResults.innerHTML = filteredPlaces
+        .map(place => createCard(place))
+        .join("");
+}
+
+
+// Search while typing
+searchInput.addEventListener("input", searchAttractions);
+
+
+// Search button
+searchButton.addEventListener("click", searchAttractions);
+
+
+// Press Enter to search
+searchInput.addEventListener("keydown", function(event) {
+
+    if (event.key === "Enter") {
+        searchAttractions();
+    }
+
+});
 
 
 

@@ -9,10 +9,9 @@
 <body>
 <div class="banner">
      <video class="banner-video" autoplay muted loop playsinline>
-        <source src="mainvideo.mp4" type="video/mp4">
+        <source src="/media/mainvideo.mp4" type="video/mp4">
         Your browser does not support video.
     </video>
-    <!-- <img src="images/singaporeimg.jpg" alt="Singapore" width="600"/> -->
     <header>
         <h1>Singapore City Guide</h1>
 
@@ -36,6 +35,31 @@
 
     </header>  
 </div>    
+<!-- SEARCH ATTRACTIONS -->
+<section class="search-section">
+
+    <h2>Discover Singapore</h2>
+
+    <p>Find your favourite places and attractions.</p>
+
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="search-input"
+            placeholder="Search attractions..."
+            autocomplete="off"
+        >
+
+        <button id="search-button" aria-label="Search">
+            🔍
+        </button>
+
+    </div>
+
+</section>
+
+<div id="search-results" class="cards-grid"></div>
    <section class="category-buttons">
 
     <a href="#landmarks" class="category-btn">Landmark</a>
