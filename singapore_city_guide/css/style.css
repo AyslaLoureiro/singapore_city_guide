@@ -45,8 +45,14 @@ h1{
 }
 
 h2{
-    color: #80652f;
+    color: #222222;
     font-size: 1.2rem;
+}
+.container-text{
+    color: #222222;
+    font-size: 1rem;
+    margin-top: 10px;
+    line-height: 1.5;
 }
 
 img{
@@ -322,7 +328,6 @@ text-align: center;
 
 .carousel-text{
     position: static;
-    /* bottom: 200px; */
     left: 25px;
     color: rgb(52, 20, 20);
     font-size: 16px;
@@ -389,6 +394,11 @@ text-align: center;
 
 .footer-about {
     max-width: 300px;
+}
+.footer .footer-text{
+    color: rgb(137, 163, 163);
+    font-size: 16px;
+    font-weight: bold;
 }
 
 .footer-about h2 {
